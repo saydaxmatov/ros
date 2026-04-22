@@ -1,0 +1,31 @@
+[1.544s] Invoking command in '/home/rustam/ros2_ws/src/my_robot_vision': DEBUGINFOD_URLS=https://debuginfod.ubuntu.com PYTHONPATH=/home/rustam/ros2_ws/build/my_robot_vision/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/rustam/ros2_ws/install/my_robot_vision/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/my_robot_vision build --build-base /home/rustam/ros2_ws/build/my_robot_vision/build install --record /home/rustam/ros2_ws/build/my_robot_vision/install.log --single-version-externally-managed install_data
+[2.057s] running egg_info
+[2.107s] writing ../../build/my_robot_vision/my_robot_vision.egg-info/PKG-INFO
+[2.107s] writing dependency_links to ../../build/my_robot_vision/my_robot_vision.egg-info/dependency_links.txt
+[2.109s] writing entry points to ../../build/my_robot_vision/my_robot_vision.egg-info/entry_points.txt
+[2.110s] writing requirements to ../../build/my_robot_vision/my_robot_vision.egg-info/requires.txt
+[2.111s] writing top-level names to ../../build/my_robot_vision/my_robot_vision.egg-info/top_level.txt
+[2.236s] reading manifest file '../../build/my_robot_vision/my_robot_vision.egg-info/SOURCES.txt'
+[2.238s] writing manifest file '../../build/my_robot_vision/my_robot_vision.egg-info/SOURCES.txt'
+[2.239s] running build
+[2.239s] running build_py
+[2.239s] copying my_robot_vision/wifi_node.py -> /home/rustam/ros2_ws/build/my_robot_vision/build/lib/my_robot_vision
+[2.242s] copying my_robot_vision/uart_node.py -> /home/rustam/ros2_ws/build/my_robot_vision/build/lib/my_robot_vision
+[2.242s] running install
+[2.259s] running install_lib
+[2.313s] copying /home/rustam/ros2_ws/build/my_robot_vision/build/lib/my_robot_vision/wifi_node.py -> /home/rustam/ros2_ws/install/my_robot_vision/lib/python3.12/site-packages/my_robot_vision
+[2.313s] copying /home/rustam/ros2_ws/build/my_robot_vision/build/lib/my_robot_vision/uart_node.py -> /home/rustam/ros2_ws/install/my_robot_vision/lib/python3.12/site-packages/my_robot_vision
+[2.314s] byte-compiling /home/rustam/ros2_ws/install/my_robot_vision/lib/python3.12/site-packages/my_robot_vision/wifi_node.py to wifi_node.cpython-312.pyc
+[2.319s] byte-compiling /home/rustam/ros2_ws/install/my_robot_vision/lib/python3.12/site-packages/my_robot_vision/uart_node.py to uart_node.cpython-312.pyc
+[2.323s] running install_data
+[2.323s] running install_egg_info
+[2.369s] removing '/home/rustam/ros2_ws/install/my_robot_vision/lib/python3.12/site-packages/my_robot_vision-0.0.0-py3.12.egg-info' (and everything under it)
+[2.369s] Copying ../../build/my_robot_vision/my_robot_vision.egg-info to /home/rustam/ros2_ws/install/my_robot_vision/lib/python3.12/site-packages/my_robot_vision-0.0.0-py3.12.egg-info
+[2.374s] running install_scripts
+[2.598s] Installing camera_node script to /home/rustam/ros2_ws/install/my_robot_vision/lib/my_robot_vision
+[2.598s] Installing qr_node script to /home/rustam/ros2_ws/install/my_robot_vision/lib/my_robot_vision
+[2.599s] Installing uart_node script to /home/rustam/ros2_ws/install/my_robot_vision/lib/my_robot_vision
+[2.600s] Installing wifi_node script to /home/rustam/ros2_ws/install/my_robot_vision/lib/my_robot_vision
+[2.600s] Installing yolo_node script to /home/rustam/ros2_ws/install/my_robot_vision/lib/my_robot_vision
+[2.601s] writing list of installed files to '/home/rustam/ros2_ws/build/my_robot_vision/install.log'
+[2.694s] Invoked command in '/home/rustam/ros2_ws/src/my_robot_vision' returned '0': DEBUGINFOD_URLS=https://debuginfod.ubuntu.com PYTHONPATH=/home/rustam/ros2_ws/build/my_robot_vision/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/rustam/ros2_ws/install/my_robot_vision/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/my_robot_vision build --build-base /home/rustam/ros2_ws/build/my_robot_vision/build install --record /home/rustam/ros2_ws/build/my_robot_vision/install.log --single-version-externally-managed install_data

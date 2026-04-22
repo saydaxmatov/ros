@@ -1,0 +1,47 @@
+[1.409s] Invoking command in '/home/rustam/ros2_ws/src/my_robot_vision': DEBUGINFOD_URLS=https://debuginfod.ubuntu.com PYTHONPATH=/home/rustam/ros2_ws/build/my_robot_vision/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/rustam/ros2_ws/install/my_robot_vision/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/my_robot_vision build --build-base /home/rustam/ros2_ws/build/my_robot_vision/build install --record /home/rustam/ros2_ws/build/my_robot_vision/install.log --single-version-externally-managed install_data
+[1.835s] running egg_info
+[1.835s] creating ../../build/my_robot_vision/my_robot_vision.egg-info
+[1.864s] writing ../../build/my_robot_vision/my_robot_vision.egg-info/PKG-INFO
+[1.864s] writing dependency_links to ../../build/my_robot_vision/my_robot_vision.egg-info/dependency_links.txt
+[1.865s] writing entry points to ../../build/my_robot_vision/my_robot_vision.egg-info/entry_points.txt
+[1.865s] writing requirements to ../../build/my_robot_vision/my_robot_vision.egg-info/requires.txt
+[1.865s] writing top-level names to ../../build/my_robot_vision/my_robot_vision.egg-info/top_level.txt
+[1.865s] writing manifest file '../../build/my_robot_vision/my_robot_vision.egg-info/SOURCES.txt'
+[1.931s] reading manifest file '../../build/my_robot_vision/my_robot_vision.egg-info/SOURCES.txt'
+[1.932s] writing manifest file '../../build/my_robot_vision/my_robot_vision.egg-info/SOURCES.txt'
+[1.933s] running build
+[1.933s] running build_py
+[1.933s] creating /home/rustam/ros2_ws/build/my_robot_vision/build
+[1.933s] creating /home/rustam/ros2_ws/build/my_robot_vision/build/lib
+[1.933s] creating /home/rustam/ros2_ws/build/my_robot_vision/build/lib/my_robot_vision
+[1.934s] copying my_robot_vision/__init__.py -> /home/rustam/ros2_ws/build/my_robot_vision/build/lib/my_robot_vision
+[1.934s] copying my_robot_vision/camera_node.py -> /home/rustam/ros2_ws/build/my_robot_vision/build/lib/my_robot_vision
+[1.934s] copying my_robot_vision/yolo_node.py -> /home/rustam/ros2_ws/build/my_robot_vision/build/lib/my_robot_vision
+[1.934s] running install
+[1.945s] running install_lib
+[1.974s] creating /home/rustam/ros2_ws/install/my_robot_vision/lib/python3.12/site-packages/my_robot_vision
+[1.974s] copying /home/rustam/ros2_ws/build/my_robot_vision/build/lib/my_robot_vision/__init__.py -> /home/rustam/ros2_ws/install/my_robot_vision/lib/python3.12/site-packages/my_robot_vision
+[1.974s] copying /home/rustam/ros2_ws/build/my_robot_vision/build/lib/my_robot_vision/camera_node.py -> /home/rustam/ros2_ws/install/my_robot_vision/lib/python3.12/site-packages/my_robot_vision
+[1.974s] copying /home/rustam/ros2_ws/build/my_robot_vision/build/lib/my_robot_vision/yolo_node.py -> /home/rustam/ros2_ws/install/my_robot_vision/lib/python3.12/site-packages/my_robot_vision
+[1.975s] byte-compiling /home/rustam/ros2_ws/install/my_robot_vision/lib/python3.12/site-packages/my_robot_vision/__init__.py to __init__.cpython-312.pyc
+[1.975s] byte-compiling /home/rustam/ros2_ws/install/my_robot_vision/lib/python3.12/site-packages/my_robot_vision/camera_node.py to camera_node.cpython-312.pyc
+[1.977s] byte-compiling /home/rustam/ros2_ws/install/my_robot_vision/lib/python3.12/site-packages/my_robot_vision/yolo_node.py to yolo_node.cpython-312.pyc
+[1.979s] running install_data
+[1.980s] creating /home/rustam/ros2_ws/install/my_robot_vision/share
+[1.980s] creating /home/rustam/ros2_ws/install/my_robot_vision/share/ament_index
+[1.980s] creating /home/rustam/ros2_ws/install/my_robot_vision/share/ament_index/resource_index
+[1.980s] creating /home/rustam/ros2_ws/install/my_robot_vision/share/ament_index/resource_index/packages
+[1.980s] copying resource/my_robot_vision -> /home/rustam/ros2_ws/install/my_robot_vision/share/ament_index/resource_index/packages
+[1.980s] creating /home/rustam/ros2_ws/install/my_robot_vision/share/my_robot_vision
+[1.980s] copying package.xml -> /home/rustam/ros2_ws/install/my_robot_vision/share/my_robot_vision
+[1.981s] creating /home/rustam/ros2_ws/install/my_robot_vision/share/my_robot_vision/launch
+[1.981s] creating /home/rustam/ros2_ws/install/my_robot_vision/share/my_robot_vision/config
+[1.981s] creating /home/rustam/ros2_ws/install/my_robot_vision/share/my_robot_vision/resource
+[1.981s] copying resource/best.pt -> /home/rustam/ros2_ws/install/my_robot_vision/share/my_robot_vision/resource
+[1.991s] running install_egg_info
+[2.030s] Copying ../../build/my_robot_vision/my_robot_vision.egg-info to /home/rustam/ros2_ws/install/my_robot_vision/lib/python3.12/site-packages/my_robot_vision-0.0.0-py3.12.egg-info
+[2.033s] running install_scripts
+[2.276s] Installing camera_node script to /home/rustam/ros2_ws/install/my_robot_vision/lib/my_robot_vision
+[2.276s] Installing yolo_node script to /home/rustam/ros2_ws/install/my_robot_vision/lib/my_robot_vision
+[2.277s] writing list of installed files to '/home/rustam/ros2_ws/build/my_robot_vision/install.log'
+[2.424s] Invoked command in '/home/rustam/ros2_ws/src/my_robot_vision' returned '0': DEBUGINFOD_URLS=https://debuginfod.ubuntu.com PYTHONPATH=/home/rustam/ros2_ws/build/my_robot_vision/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/rustam/ros2_ws/install/my_robot_vision/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/my_robot_vision build --build-base /home/rustam/ros2_ws/build/my_robot_vision/build install --record /home/rustam/ros2_ws/build/my_robot_vision/install.log --single-version-externally-managed install_data

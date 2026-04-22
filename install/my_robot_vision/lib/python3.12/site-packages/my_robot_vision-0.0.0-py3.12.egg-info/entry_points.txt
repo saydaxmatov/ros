@@ -1,0 +1,6 @@
+[console_scripts]
+camera_node = my_robot_vision.camera_node:main
+qr_node = my_robot_vision.qr_node:main
+uart_node = my_robot_vision.uart_node:main
+wifi_node = my_robot_vision.wifi_node:main
+yolo_node = my_robot_vision.yolo_node:main
